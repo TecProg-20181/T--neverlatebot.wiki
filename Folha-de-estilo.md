@@ -51,7 +51,7 @@ def function():
 
 ```py
 def function():
-#Do something.
+# Do something.
 ```
 
 * #### 3.5. Nos testes, o comentário deve indicar o comportamento esperado do teste de forma concisa.
